@@ -1,4 +1,4 @@
-<a href="https://adem-massous.dev"><img src="banner.svg" alt="Adem Massous, engineering student in AI and data. A football rolls along a road at night, from Monastir to Sousse, then across the sea to Calais." width="100%"></a>
+<a href="https://adem-massous.dev"><img src="scene.svg" alt="Adem Massous, engineering student in AI and data, open to an apprenticeship in September 2027. On the left, Adem as a child at his first computer. On the right, Adem today, waving from his desk. A football rolls between them." width="100%"></a>
 
 I'm Adem, an engineering student at EILCO in Calais, France, with a bachelor's degree in software engineering. I like taking AI out of the notebook and putting it into software people can use.
 
